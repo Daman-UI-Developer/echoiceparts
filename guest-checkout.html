@@ -1,0 +1,748 @@
+<!DOCTYPE html
+  PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Guest Checkout | Echoice Parts</title>
+  <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.15.4/css/all.css">
+  <link href="fonts/stylesheet.css" rel="stylesheet" type="text/css" />
+  <link href="css/animation.css" rel="stylesheet" type="text/css">
+  <link href="css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+  <link href="css/custom.css" rel="stylesheet" type="text/css" />
+  <link href="css/style.css" rel="stylesheet" type="text/css" />
+  <link href="css/responsive.css" rel="stylesheet" type="text/css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+  <!-- CSS -->
+</head>
+
+<body>
+  <!-- HEADER-SECTION -->
+  <header>
+    <div class="top-strip">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12">
+            <div class="top-strip-in">
+              <div class="logo"><a href="index.html"><img src="images/logo.png" alt="" /></a></div>
+              <div class="search">
+                <form action="">
+                  <div class="search-wrap">
+                    <div class="tag-search">
+                      <button type="button">All <i class="far fa-chevron-down"></i></button>
+                      <div class="tag-search-list">
+                        <ul>
+                          <li><a href="#">All</a></li>
+                          <li><a href="#">Trending Products</a></li>
+                          <li><a href="#">Top Selling</a></li>
+                          <li><a href="#">New Arrivals</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                    <label class="search-lbl">
+                      <input type="text" placeholder="Search by Part number and name" />
+                      <div class="search-lbl-list">
+                        <ul>
+                          <li><a href="product-details.html">Lorem Ipsum is simply dummy</a></li>
+                          <li><a href="product-details.html">Lorem Ipsum is simply dummy</a></li>
+                          <li><a href="product-details.html">Lorem Ipsum is simply dummy</a></li>
+                          <li><a href="product-details.html">Lorem Ipsum is simply dummy</a></li>
+                        </ul>
+                        <div class="advance-src">
+                          <a href="advanced-search.html">Advanced Search</a>
+                        </div>
+                      </div>
+                    </label>
+                  </div>
+                  <div class="search-btn">
+                    <button type="submit">Search</button>
+                  </div>
+                </form>
+              </div>
+              <div class="stip-right-section">
+                <div class="login-btn">
+                  <p>Hello,<a href="javascript:void(0);" data-bs-dismiss="modal" data-bs-toggle="modal"
+                      data-bs-target="#signin-popup"> Sign In</a>
+                  </p> <span></span>
+                  <p><a href="javascript:void(0);" data-bs-dismiss="modal" data-bs-toggle="modal"
+                      data-bs-target="#signup-popup">Register</a></p>
+                </div>
+                <div class="cart-btn">
+                  <a href="my-cart.html"><span>01</span><img src="images/cart.svg" alt="" /></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- HEADER-SECTION -->
+  <main>
+    <!-- PAGE-BREADCRUMBS -->
+    <div class="page-breadcrumbs">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12">
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="my-cart.html">My cart</a></li>
+              <li>Checkout</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- PAGE-BREADCRUMBS -->
+    <div class="my-cart-wrap">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8 col-md-6">
+            <div class="checkout-heading">
+              <h1>SHIPPING</h1>
+            </div>
+            <div class="shipping-page-wrap">
+              <form>
+                <div class="check-ship-wrap">
+                  <div class="shipping-address mt-0">
+                    <h1>SHIPPING ADDRESS</h1>
+                    <div class="guest-shipping-address">
+                      <label>Name*<input type="text"></label>
+                      <label>Phone*<input type="text"></label>
+                      <label>Email*<input type="text"></label>
+                      <label>Company*<input type="text"></label>
+                      <p>Note: If country not US, sales tax is always 0 for guests</p>
+                    </div>
+                    <div class="shipping-address-in">
+                      <h3><b>Shipping to:</b> Chris Cobb789 State Rt. 29N Tunkhannock, PA 18657
+                        United States.</h3>
+                      <button type="button" data-bs-target="#shipping-popup" data-bs-toggle="modal">New Address<img
+                          src="images/plus.svg" alt=""></button>
+                    </div>
+                  </div>
+                  <div class="pickup-address">
+                    <h1><span>Pickup Location-</span> 153 Main Street 2A Medford MA 02155.</h1>
+                  </div>
+                </div>
+                <div class="check-payment-wrap">
+                  <h1>Payment Method*</h1>
+                  <div class="check-payment-radio">
+                    <input type="radio" hidden checked id="card-pay" name="payment" value="card">
+                    <label for="card-pay"><img src="images/card.svg" alt="" />Credit Card</label>
+                    <input type="radio" hidden id="bank-pay" name="payment" value="bank">
+                    <label for="bank-pay"> <img src="images/bank.svg" alt="" />On Account</label>
+                  </div>
+                  <div class="payment-form card-form">
+                    <input type="number" min="0" class="card-number" placeholder="Card Number*">
+                    <input type="number" min="0" placeholder="MM/YY">
+                    <input type="number" min="0" placeholder="CVV">
+                  </div>
+                  <div class="payment-form bank-form">
+                    <input type="text" class="bank-number" placeholder="Bank Name*">
+                    <input type="number" min="0" placeholder="Account Number*">
+                    <input type="number" min="0" placeholder="Routing Number*">
+                  </div>
+                </div>
+                <div class="billing-add">
+                  <h1><!-- <input type="checkbox"> --><span>Billing address:</span> Same as shipping address.</h1>
+                </div>
+                <div class="delivery-option-wrap">
+                  <h1>Delivery Option</h1>
+                  <label><input type="radio" value="ground" checked name="delivery-option"> UPS Ground </label>
+                  <label><input type="radio" value="air" name="delivery-option"> UPS 2nd Day Air </label>
+                  <h2>Purchase order (optional)</h2>
+                </div>
+                <div class="delivery-option-form">
+                  <label><span>PO Number</span><input type="text" placeholder="Enter PO number"></label>
+                  <p>Comments (optional)</p>
+                  <textarea></textarea>
+                </div>
+              </form>
+              <hr />
+              <div class="my-order-details shipping-table">
+                <h2>Item Summary</h2>
+                <div class="table-responsive">
+                  <table>
+                    <tbody>
+                      <tr>
+                        <th>&nbsp;</th>
+                        <th>&nbsp;</th>
+                        <th>Price</th>
+                        <th>Quantity</th>
+                        <th>Total</th>
+                      </tr>
+                      <tr>
+                        <td><img src="images/advanced-search/product.jpg" alt=""></td>
+                        <td>
+                          <h1>Combustion Sensor 0241245669</h1>
+                          <p>BOS 7330</p>
+                        </td>
+                        <td>
+                          <p>$65.00</p>
+                        </td>
+                        <td>
+                          <p>1</p>
+                        </td>
+                        <td>
+                          <p>$65.00 </p>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td><img src="images/advanced-search/product.jpg" alt=""></td>
+                        <td>
+                          <h1>Combustion Sensor 0241245669</h1>
+                          <p>BOS 7330</p>
+                        </td>
+                        <td>
+                          <p>$65.00</p>
+                        </td>
+                        <td>
+                          <p>1</p>
+                        </td>
+                        <td>
+                          <p>$65.00 </p>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="cart-order-summary">
+              <h1>ORDER SUMMARY</h1>
+              <ul>
+                <li>
+                  <span>Items</span>
+                  <span>3</span>
+                </li>
+                <li>
+                  <span>Tax</span>
+                  <span>$15.00</span>
+                </li>
+                <li>
+                  <span>Shipping</span>
+                  <span>$15.00</span>
+                </li>
+                <li>
+                  <span><b>Order Total</b></span>
+                  <span>$2737.00</span>
+                </li>
+              </ul>
+              <p>Note: Shipping and payment options can be selected in Checkout</p>
+              <a href="payment-successful.html">Place your order</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <!-- FOOTER-SECTION -->
+  <footer>
+    <div class="footer-wrap">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12">
+            <div class="footer-inner">
+              <div class="footer-in-box">
+                <div class="logo-img">
+                  <a href="index.html">
+                    <img src="images/logo.png" alt="" />
+                  </a>
+                </div>
+                <p>Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer
+                  took a galley of type and scrambled.</p>
+              </div>
+              <div class="footer-in-box">
+                <h1>Information</h1>
+                <ul>
+                  <li><a href="javascript:void(0);" data-bs-dismiss="modal" data-bs-toggle="modal"
+                      data-bs-target="#signin-popup">Login</a></li>
+                  <li><a href="about.html">About Us</a></li>
+                  <li><a href="javascript:void(0);" data-bs-dismiss="modal" data-bs-toggle="modal"
+                      data-bs-target="#signup-popup">Sign Up</a></li>
+                  <li><a href="my-account.html">Settings</a></li>
+                  <li><a href="my-orders.html">My Orders</a></li>
+                </ul>
+              </div>
+              <div class="footer-in-box">
+                <h1>Quick Links</h1>
+                <ul>
+                  <li><a href="index.html">Home</a></li>
+                  <li><a href="about.html">About Us</a></li>
+                  <li><a href="products.html">Our Products</a></li>
+                  <li><a href="blog.html">Blog</a></li>
+                  <li><a href="contact-us.html">Contact us</a></li>
+                </ul>
+              </div>
+              <div class="footer-in-box">
+                <h1>Customer Services</h1>
+                <ul>
+                  <li><a href="terms-conditions.html">Terms & Conditions</a></li>
+                  <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                  <li><a href="shipping-rates.html">Shipping Rates</a></li>
+                  <li><a href="returns.html">Returns</a></li>
+                  <li><a href="faq.html">FAQ</a></li>
+                </ul>
+              </div>
+              <div class="footer-in-box">
+                <h1>Our Information</h1>
+                <h2><span><img src="images/footer/loaction.svg" alt="" /></span> <a href="#">Energy Choice, Inc.153 Main
+                    Street, Suite 2A,Medford, MA 02155 U.S.A.</a></h2>
+                <h2><span><img src="images/footer/call.svg" alt="" /></span> <a href="#">+1 617-939-0160</a></h2>
+                <h2><span><img src="images/footer/mail.svg" alt="" /></span> <a href="#">parts@energychoice.com</a>
+                </h2>
+                <p>WE ACCEPT: Pay by Credit Card</p>
+                <div class="pay-img">
+                  <img src="images/footer/payment/1.svg" alt="" />
+                  <img src="images/footer/payment/2.svg" alt="" />
+                  <img src="images/footer/payment/3.svg" alt="" />
+                  <img src="images/footer/payment/4.svg" alt="" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Copyright Energy Choice, Inc. © 2024</p>
+      </div>
+    </div>
+  </footer>
+  <!-- FOOTER-SECTION -->
+
+  <!-- SIGNIN-POPUP -->
+  <div class="modal-box">
+    <div class="modal fade all-top-popup" id="signin-popup" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+      <div class="modal-dialog" role="document">
+        <div class="modal-content">
+          <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close"><span
+              aria-hidden="true">×</span></button>
+          <div class="modal-body">
+            <div class="share-detail-wrap">
+              <div class="share-detail-heading">
+                <h1>Sign In</h1>
+              </div>
+              <form action="my-account.html" class="share-detail-form">
+                <div>
+                  <label for="">
+                    <img src="images/modal-icons/call-mail.svg" alt="" />
+                    <input type="text" placeholder="Enter Your Registered Email/Phone" />
+                  </label>
+                </div>
+                <div>
+                  <label for="">
+                    <img src="images/modal-icons/password.svg" alt="" />
+                    <input type="password" placeholder="Password" class="password" />
+                    <div class="password-eye">
+                      <div class="eye eye-close"></div>
+                    </div>
+                  </label>
+                </div>
+                <div class="signin-forgotpass-wrap">
+                  <a href="javascript:void(0);" data-bs-dismiss="modal" data-bs-toggle="modal"
+                    data-bs-target="#forgotpass-popup">Forgot Password?</a>
+                </div>
+                <input type="submit" value="submit" class="common-popup-btn">
+                <div class="or-sec-wrap">
+                  <h3>OR</h3>
+                  <h4>Sign in using</h4>
+                </div>
+                <div class="social-container">
+                  <div class="social-item">
+                    <a href="#"><img src="images/modal-icons/google.svg" alt="" /></a>
+                  </div>
+                  <div class="social-item">
+                    <a href="#"><img src="images/modal-icons/facebook.svg" alt="" /></a>
+                  </div>
+                </div>
+                <div class="signin-forgotpass-wrap">
+                  <a href="javascript:void(0);" data-bs-dismiss="modal" data-bs-toggle="modal"
+                    data-bs-target="#signup-popup">Don't have an account?<span> Sign Up </span></a>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- SIGNIN-POPUP -->
+
+  <!-- SIGNUP-POPUP -->
+  <div class="modal-box">
+    <div class="modal fade all-top-popup" id="signup-popup" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+      <div class="modal-dialog" role="document">
+        <div class="modal-content">
+          <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close"><span
+              aria-hidden="true">×</span></button>
+          <div class="modal-body">
+            <div class="share-detail-wrap">
+              <div class="share-detail-heading">
+                <h1>Sign Up</h1>
+              </div>
+              <form action="" class="share-detail-form">
+                <div>
+                  <label for="">
+                    <img src="images/modal-icons/name.svg" alt="" />
+                    <input type="text" placeholder="Name*" />
+                  </label>
+                </div>
+                <div>
+                  <label for="">
+                    <input type="text" placeholder="Enter Your Registered Email*" />
+                    <img src="images/modal-icons/mail.svg" alt="" />
+                  </label>
+                </div>
+                <div>
+                  <label for="">
+                    <input type="text" placeholder="Enter Your Registered Phone*" />
+                    <img src="images/modal-icons/call.svg" alt="" />
+                  </label>
+                </div>
+                <div>
+                  <label for="">
+                    <input type="text" placeholder="Enter your Company Name" />
+                    <img src="images/modal-icons/company.svg" alt="" />
+                  </label>
+                </div>
+                <div>
+                  <label for="">
+                    <img src="images/modal-icons/password.svg" alt="" />
+                    <input type="password" placeholder="Create password*" class="password" />
+                    <div class="password-eye">
+                      <div class="eye eye-close"></div>
+                    </div>
+                  </label>
+                </div>
+                <div>
+                  <label for="">
+                    <img src="images/modal-icons/password.svg" alt="" />
+                    <input type="password" placeholder="Confirm password*" class="password" />
+                    <div class="password-eye">
+                      <div class="eye eye-close"></div>
+                    </div>
+                  </label>
+                </div>
+                <div>
+                  <label>
+                    <input type="text" disabled placeholder="Tax Exempt Certificate" />
+                    <div for="certificate-file" class="certificate-file">
+                      UPLOAD
+                      <img src="images/modal-icons/upload.svg" alt="" />
+                      <input type="file" id="certificate-file" />
+                    </div>
+                    <img src="images/modal-icons/certificate.svg" alt="" />
+                  </label>
+                </div>
+                <div class="privacy-terms-wrap">
+                  <span>By signing up, you agree to our <a href="terms-conditions.html">Terms & Conditions</a> and <a
+                      href="privacy-policy.html">Privacy Policy</a>.</span>
+                </div>
+                <input type="button" value="submit" class="common-popup-btn" data-bs-dismiss="modal"
+                  data-bs-toggle="modal" data-bs-target="#ac-verification-popup" />
+                <div class="or-sec-wrap">
+                  <h3>OR</h3>
+                  <h4>Sign Up Using</h4>
+                </div>
+                <div class="social-container">
+                  <div class="social-item">
+                    <a href="#"><img src="images/modal-icons/google.svg" alt="" /></a>
+                  </div>
+                  <div class="social-item">
+                    <a href="#"><img src="images/modal-icons/facebook.svg" alt="" /></a>
+                  </div>
+                </div>
+                <div class="signin-forgotpass-wrap">
+                  <a href="javascript:void(0);" data-bs-dismiss="modal" data-bs-toggle="modal"
+                    data-bs-target="#signin-popup">Already have an account?<span> Sign In </span></a>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- SIGNUP-POPUP -->
+  <!-- ACCOUNT-VERIFICATION-POPUP -->
+  <div class="modal-box">
+    <div class="modal fade other-top-popup" id="ac-verification-popup" tabindex="-1" role="dialog"
+      aria-labelledby="myModalLabel">
+      <div class="share-detail-pop">
+        <div class="modal-dialog" role="document">
+          <div class="modal-content">
+            <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close"><span
+                aria-hidden="true">×</span></button>
+            <div class="modal-body">
+              <div class="share-detail-wrap">
+                <div class="share-detail-heading">
+                  <h1>Verification Code</h1>
+                  <p>Enter the verification code you have received on your registered email </p>
+                </div>
+                <form action="my-account.html" class="share-detail-form">
+                  <div class="inputotp-wrap">
+                    <input type="number" class="form-control-otp inputs" maxlength="1"
+                      onkeypress="if(this.value.length==1) return false;">
+                    <input type="number" class="form-control-otp inputs" maxlength="1"
+                      onkeypress="if(this.value.length==1) return false;">
+                    <input type="number" class="form-control-otp inputs" maxlength="1"
+                      onkeypress="if(this.value.length==1) return false;">
+                    <input type="number" class="form-control-otp inputs" maxlength="1"
+                      onkeypress="if(this.value.length==1) return false;">
+                  </div>
+                  <input type="submit" value="submit" class="common-popup-btn" data-bs-dismiss="modal">
+                  <div class="signin-forgotpass-wrap">
+                    <a href="javascript:void(0);" class="">Didn't receive the verification code?<span> RESEND
+                      </span></a>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- ACCOUNT-VERIFICATION-POPUP -->
+
+  <!-- FORGOTPASS-POPUP -->
+  <div class="modal-box">
+    <div class="modal fade other-top-popup" id="forgotpass-popup" tabindex="-1" role="dialog"
+      aria-labelledby="myModalLabel">
+      <div class="share-detail-pop">
+        <div class="modal-dialog" role="document">
+          <div class="modal-content">
+            <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close"><span
+                aria-hidden="true">×</span></button>
+            <div class="modal-body">
+              <div class="share-detail-wrap">
+                <div class="share-detail-heading">
+                  <h1>Forgot Password</h1>
+                </div>
+                <form action="" class="share-detail-form">
+                  <div>
+                    <label for="">
+                      <input type="text" placeholder="Enter Your Registered Email">
+                      <img src="images/modal-icons/mail.svg" alt="" />
+                    </label>
+                  </div>
+                  <input type="button" value="submit" class="common-popup-btn" data-bs-dismiss="modal"
+                    data-bs-toggle="modal" data-bs-target="#verification-popup">
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- FORGOTPASS-POPUP -->
+
+  <!-- VERIFICATION-POPUP -->
+  <div class="modal-box">
+    <div class="modal fade other-top-popup" id="verification-popup" tabindex="-1" role="dialog"
+      aria-labelledby="myModalLabel">
+      <div class="share-detail-pop">
+        <div class="modal-dialog" role="document">
+          <div class="modal-content">
+            <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close"><span
+                aria-hidden="true">×</span></button>
+            <div class="modal-body">
+              <div class="share-detail-wrap">
+                <div class="share-detail-heading">
+                  <h1>Verification Code</h1>
+                  <p>Enter the verification code you have received on your registered email </p>
+                </div>
+                <form action="" class="share-detail-form">
+                  <div class="inputotp-wrap">
+                    <input type="number" class="form-control-otp inputs" maxlength="1"
+                      onkeypress="if(this.value.length==1) return false;">
+                    <input type="number" class="form-control-otp inputs" maxlength="1"
+                      onkeypress="if(this.value.length==1) return false;">
+                    <input type="number" class="form-control-otp inputs" maxlength="1"
+                      onkeypress="if(this.value.length==1) return false;">
+                    <input type="number" class="form-control-otp inputs" maxlength="1"
+                      onkeypress="if(this.value.length==1) return false;">
+                  </div>
+                  <input type="button" value="submit" class="common-popup-btn" data-bs-dismiss="modal"
+                    data-bs-toggle="modal" data-bs-target="#reset-pass-popup">
+                  <div class="signin-forgotpass-wrap">
+                    <a href="javascript:void(0);" class="">Didn't receive the verification code?<span> RESEND
+                      </span></a>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- VERIFICATION-POPUP -->
+
+  <!-- RESET-PASSWORD-POPUP -->
+  <div class="modal-box">
+    <div class="modal fade other-top-popup" id="reset-pass-popup" tabindex="-1" role="dialog"
+      aria-labelledby="myModalLabel">
+      <div class="share-detail-pop">
+        <div class="modal-dialog" role="document">
+          <div class="modal-content">
+            <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close"><span
+                aria-hidden="true">×</span></button>
+            <div class="modal-body">
+              <div class="share-detail-wrap">
+                <div class="share-detail-heading">
+                  <h1>Reset Password</h1>
+                </div>
+                <form action="" class="share-detail-form">
+                  <div>
+                    <label for="">
+                      <img src="images/modal-icons/password.svg" alt="" />
+                      <input type="password" placeholder="Create password" class="password" />
+                      <div class="password-eye">
+                        <div class="eye eye-close"></div>
+                      </div>
+                    </label>
+                  </div>
+                  <div>
+                    <label for="">
+                      <img src="images/modal-icons/password.svg" alt="" />
+                      <input type="password" placeholder="Confirm password" class="password" />
+                      <div class="password-eye">
+                        <div class="eye eye-close"></div>
+                      </div>
+                    </label>
+                  </div>
+                  <input type="button" value="submit" class="common-popup-btn" data-bs-dismiss="modal"
+                    data-bs-toggle="modal" data-bs-target="#password-changes-popup" />
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- RESET-PASSWORD-POPUP -->
+
+  <!-- PASSWORD-CHANGED-POPUP -->
+  <div class="modal-box">
+    <div class="modal fade last-top-popup" id="password-changes-popup" tabindex="-1" role="dialog"
+      aria-labelledby="myModalLabel">
+      <div class="share-detail-pop">
+        <div class="modal-dialog" role="document">
+          <div class="modal-content">
+            <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close"><span
+                aria-hidden="true">×</span></button>
+            <div class="modal-body">
+              <div class="share-detail-wrap">
+                <div class="share-detail-heading">
+                  <h1>Password Changed</h1>
+                  <p>Your password has been changed successfully!</p>
+                </div>
+                <form action="" class="share-detail-form">
+                  <input type="button" value="OK" class="okk-btn" data-bs-target="#signin-popup" data-bs-dismiss="modal"
+                    data-bs-toggle="modal">
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- PASSWORD-CHANGED-POPUP -->
+  <!-- SHIPPING-ADDRESS-POPUP -->
+  <div class="modal-box">
+    <div class="modal fade" id="shipping-popup" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+      <div class="share-detail-pop">
+        <div class="modal-dialog" role="document">
+          <div class="modal-content">
+            <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close"><span
+                aria-hidden="true">×</span></button>
+            <div class="modal-body">
+              <div class="shipping-pop">
+                <h1>Shipping Address</h1>
+                <form action="">
+                  <label><span>Address Title*</span><input type="text" placeholder="Enter Address Title"></label>
+                  <label>
+                    <span>Address Type *</span>
+                    <div class="advance-drop-btn">Select Address Type <i class="fas fa-caret-down"></i></div>
+                    <div class="advance-drop-list">
+                      <ul style="overflow-y: auto;">
+                        <li>Shipping</li>
+                        <li>Shipping</li>
+                      </ul>
+                    </div>
+                  </label>
+                  <label><span>Address Line 1*</span><input type="text" placeholder="Enter the address"></label>
+                  <label><span>Address Line 2*</span><input type="text" placeholder="Enter the address"></label>
+                  <label>
+                    <span>Country*</span>
+                    <div class="advance-drop-btn">Select Country <i class="fas fa-caret-down"></i></div>
+                    <div class="advance-drop-list">
+                      <ul>
+                        <li>United States</li>
+                        <li>United States</li>
+                        <li>United States</li>
+                        <li>United States</li>
+                        <li>United States</li>
+                      </ul>
+                    </div>
+                  </label>
+                  <label>
+                    <span>State*</span>
+                    <div class="advance-drop-btn">Select State <i class="fas fa-caret-down"></i></div>
+                    <div class="advance-drop-list">
+                      <ul>
+                        <li>NY</li>
+                        <li>NY</li>
+                        <li>NY</li>
+                        <li>NY</li>
+                        <li>NY</li>
+                      </ul>
+                    </div>
+                  </label>
+                  <label>
+                    <span>City*</span>
+                    <div class="advance-drop-btn">Select City <i class="fas fa-caret-down"></i></div>
+                    <div class="advance-drop-list">
+                      <ul>
+                        <li>New York</li>
+                        <li>New York</li>
+                        <li>New York</li>
+                        <li>New York</li>
+                        <li>New York</li>
+                      </ul>
+                    </div>
+                  </label>
+                  <label><span>Zip code*</span><input type="text" placeholder="Enter Zip code"></label>
+                  <label><span>Phone *</span><input type="text" placeholder="Enter Mobile Number"></label>
+                  <div class="shipping-pop-btn">
+                    <input type="reset" value="Cancel" data-bs-dismiss="modal" class="active ad-clr-btn">
+                    <input type="button" value="Confirm" data-bs-dismiss="modal" class="ad-src-btn">
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- SHIPPING-ADDRESS-POPUP -->
+  <!-- JS -->
+  <script src="js/jquery.js" type="text/javascript"></script>
+  <script src="js/bootstrap.bundle.min.js" type="text/javascript"></script>
+  <script src="js/custom.js" type="text/javascript"></script>
+  <script src="js/animation.js" type="text/javascript"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+</body>
+
+</html>
